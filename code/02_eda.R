@@ -28,3 +28,10 @@ boxplot(Age ~ Diabetes_binary,
         main = "Age by Diabetes Status",
         xlab = "Diabetes Status",
         ylab = "Age Category")
+
+# Additional data quality checks
+sum(duplicated(df))
+
+nrow(df) - sum(duplicated(df))
+
+range(df$BMI)
